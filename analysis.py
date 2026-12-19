@@ -46,3 +46,9 @@ print(labels[:10])
 
 hits = sales[sales > 1]
 print(len(hits))
+#___________________________________________________________________________
+# Normalize with broadcasting: subtract the mean and divide by the std for every value at once
+normalized = (sales - sales.mean()) / sales.std()
+print(normalized[:5], normalized.mean(), normalized.std())
+
+print(df["Global_Sales"].std(), sales.std())
