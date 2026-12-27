@@ -26,7 +26,7 @@ print(action_recent.shape)
 print(action_recent.head())
 #___________________________________________________________________________
 # New column: North America's share of each game's global sales, in percent
-df["NA_Share_Pct"] = df["NA_Sales"] / df["Global_Sales"] * 100
+df["Na_Share"] = df["NA_Sales"] / df["Global_Sales"] * 100
 
 top5 = df.sort_values("Global_Sales", ascending=False).head(5)
 print(top5[["Name", "Platform", "Global_Sales"]])
