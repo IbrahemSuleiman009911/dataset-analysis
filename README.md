@@ -13,3 +13,6 @@ After dropping 271 rows with a missing year, 16,327 games remain. Sales are very
 
 Limitation: the 271 games with a missing year were dropped, so they are not part of the analysis.## Results
 The file results/summary.csv shows the mean, maximum and number of games for global sales (in millions) on each platform. The NA_Sales_Z column shows how many standard deviations each game's North America sales are from the average, where a positive value means above average.
+
+this project also practises Git.
+It uses branches, restore, revert and stash.
