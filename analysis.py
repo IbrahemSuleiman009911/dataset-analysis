@@ -59,3 +59,8 @@ import os
 summary = df.groupby("Platform")["Global_Sales"].agg(["mean", "max", "count"])
 os.makedirs("results", exist_ok=True)
 summary.to_csv("results/summary.csv")
+
+# z-score of North America sales
+x = df["NA_Sales"].to_numpy()
+df["NA_Sales_Z"] = (x - x.mean()) / x.std()
+print(df["NA_Sales_Z"].head())
