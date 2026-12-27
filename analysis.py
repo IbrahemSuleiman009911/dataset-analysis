@@ -52,12 +52,10 @@ print(len(hits))
 normalized = (sales - sales.mean()) / sales.std()
 print(normalized[:5], normalized.mean(), normalized.std())
 
-print(df["Global_Sales"].std(), sales.std())[200~# Summary table: global sales statistics for each platform
+print(df["Global_Sales"].std(), sales.std())
+
+# Summary table: global sales statistics for each platform
 import os
 summary = df.groupby("Platform")["Global_Sales"].agg(["mean", "max", "count"])
 os.makedirs("results", exist_ok=True)
 summary.to_csv("results/summary.csv")
-# z-score: how many standard deviations each game's NA sales are from the average
-x = df["NA_Sales"].to_numpy()
-df["NA_Sales_Z"] = (x - x.mean()) / x.std()
-print(df["NA_Sales_Z"].head())
